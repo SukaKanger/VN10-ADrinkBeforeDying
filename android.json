@@ -1,0 +1,27 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u5200\u4e0e\u9152 \u00b7 Wineblade",
+    "include_pil": false,
+    "include_sqlite": false,
+    "key_alias": "wineblade",
+    "key_password": "__PENDING__",
+    "keystore": "D:/Desktop/JAVAKS/sukavn-key/Wineblade-key.jks",
+    "keystore_password": "__PENDING__",
+    "layout": null,
+    "name": "\u5200\u4e0e\u9152 \u00b7 Wineblade",
+    "numeric_version": 12802,
+    "orientation": "sensorLandscape",
+    "package": "com.sukakanger.wineblade",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": false,
+    "version": "1.28.2-5-beta"
+}
